@@ -145,6 +145,26 @@ Example: https://github.com/stacksimplify/azure-devops-aks-kubernetes-terraform-
 - Security: Grant access permissions to all pipelines (check it - leave to default)
 - Click on **SAVE**
 
+**- Service connection Manual creation**
+- with the help of azure active directory it will be created.
+- <img width="637" height="470" alt="image" src="https://github.com/user-attachments/assets/c0d3b260-eb58-4063-ae94-c0230cc7a8e3" />
+- <img width="961" height="422" alt="image" src="https://github.com/user-attachments/assets/968f6180-f620-4504-87c7-0a0621b39d42" />
+<img width="941" height="459" alt="image" src="https://github.com/user-attachments/assets/f9987175-90ad-410f-a006-11be12443c2c" />
+
+--create new app regiestration
+
+<img width="989" height="412" alt="image" src="https://github.com/user-attachments/assets/21f974b2-0471-4c2e-af32-d9d555434189" />
+
+--once done, create one secret and copy value and id
+
+  <img width="939" height="474" alt="image" src="https://github.com/user-attachments/assets/e47570fb-6ff5-4849-a4f2-9c0deb31d0d9" />
+
+--copy svc principal id and tenant id
+
+![Uploading image.png…]()
+
+
+
 
 ## Step-08: VERY IMPORTANT FIX: Provide Permission to create Azure AD Groups
 - Provide permission for Service connection created in previous step to create Azure AD Groups
