@@ -161,9 +161,7 @@ Example: https://github.com/stacksimplify/azure-devops-aks-kubernetes-terraform-
 
 --copy svc principal id and tenant id
 
-![Uploading image.png…]()
-
-
+<img width="873" height="491" alt="image" src="https://github.com/user-attachments/assets/58fab7db-ae8a-44be-a064-97ffa6a5d793" />
 
 
 ## Step-08: VERY IMPORTANT FIX: Provide Permission to create Azure AD Groups
