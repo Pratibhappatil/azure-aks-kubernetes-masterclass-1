@@ -177,7 +177,7 @@ Example: https://github.com/stacksimplify/azure-devops-aks-kubernetes-terraform-
 - Click on **Application Permissions**
 - Check **Directory.ReadWrite.All** and click on **Add Permission**
 - Click on **Grant Admin consent for Default Directory**
-
+<img width="949" height="426" alt="image" src="https://github.com/user-attachments/assets/e41cdef6-ae0d-4b0e-b809-27cb9ae24471" />
 
 
 ## Step-09: Create SSH Public Key for Linux VMs
@@ -207,6 +207,9 @@ Public File: aks-terraform-devops-ssh-key-ububtu.pub (To be uploaded to Azure De
 - Go to Azure DevOps -> aksdemo2 -> terraform-azure-aks -> Pipelines -> Library
 - Secure File -> Upload file named **aks-terraform-devops-ssh-key-ububtu.pub**
 - Open the file and click on **Pipeline permissions -> Authorize for use in all pipelines**
+
+- <img width="928" height="459" alt="image" src="https://github.com/user-attachments/assets/9f0df66f-b839-4e52-8c63-3ba834e04065" />
+
 - Click on **SAVE**
 
 
